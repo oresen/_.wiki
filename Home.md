@@ -8,3 +8,4 @@ Welcome to the oresen wiki!
 |table|string|テーブルを表示したい|
 
 [リンクのテキスト](リンクのアドレス "リンクのタイトル")
+[あ](google.com)
